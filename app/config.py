@@ -19,7 +19,7 @@ DEFAULTS = {
     "NEXUS_STT_FALLBACK_MODEL": "gemini-3.1-flash-lite",
     "NEXUS_TTS_MODEL": "polly-standard",
     "NEXUS_TTS_VOICE": "Joanna",
-    "NEXUS_PROMPT_VERSION": "v1",
+    "NEXUS_PROMPT_VERSION": "v2",
 }
 
 

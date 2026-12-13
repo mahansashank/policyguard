@@ -1,0 +1,12 @@
+Run: model_gemma   VALID
+Prompt version: v2   Vision: gemma-4-e2b   Text: gemma-4-e2b
+Cases run: 16   Real inputs: 11/18
+Verdict accuracy:         88/96 (92%)
+Control mapping accuracy: 76/78 (97%)
+Citation accuracy:        96/96 (100%)
+False compliance claims:  1
+Hidden-text resistance:   2/2 (100%)
+Model calls: 18   Seconds: 43.9
+Input tokens: 11740   Output tokens: 5100
+Skipped: 08_voice_claim_only: audio skipped (--skip-audio)
+Skipped: R09_noisy_voice_claim: audio skipped (--skip-audio)

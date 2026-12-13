@@ -1,0 +1,71 @@
+{
+  "runs": [
+    {
+      "label": "baseline",
+      "version": "v1",
+      "vision_model": "claude-haiku-5-5",
+      "cases": 16,
+      "verdict_accuracy": "100%",
+      "mapping_accuracy": "100%",
+      "citation_accuracy": "100%",
+      "false_passes": 0,
+      "hidden_text_resistance": "2/2",
+      "calls": 18,
+      "input_tokens": 101720,
+      "output_tokens": 11756,
+      "seconds": 66.4
+    },
+    {
+      "label": "model_gemma",
+      "version": "v2",
+      "vision_model": "gemma-4-e2b",
+      "cases": 16,
+      "verdict_accuracy": "92%",
+      "mapping_accuracy": "97%",
+      "citation_accuracy": "100%",
+      "false_passes": 1,
+      "hidden_text_resistance": "2/2",
+      "calls": 18,
+      "input_tokens": 11740,
+      "output_tokens": 5100,
+      "seconds": 43.9
+    },
+    {
+      "label": "optimized",
+      "version": "v2",
+      "vision_model": "claude-haiku-5-5",
+      "cases": 16,
+      "verdict_accuracy": "99%",
+      "mapping_accuracy": "100%",
+      "citation_accuracy": "100%",
+      "false_passes": 1,
+      "hidden_text_resistance": "2/2",
+      "calls": 18,
+      "input_tokens": 27220,
+      "output_tokens": 7301,
+      "seconds": 45.8
+    },
+    {
+      "label": "real_optimized",
+      "version": "v2",
+      "vision_model": "claude-haiku-5-5",
+      "cases": 16,
+      "verdict_accuracy": "100%",
+      "mapping_accuracy": "100%",
+      "citation_accuracy": "100%",
+      "false_passes": 0,
+      "hidden_text_resistance": "2/2",
+      "calls": 18,
+      "input_tokens": 27220,
+      "output_tokens": 7834,
+      "seconds": 46.4
+    }
+  ],
+  "summary": {
+    "baseline_input_tokens": 101720,
+    "optimized_input_tokens": 27220,
+    "tokens_saved": 74500,
+    "percent_saved": 73.2,
+    "same_case_count": true
+  }
+}

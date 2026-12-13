@@ -1,0 +1,12 @@
+Run: real_optimized   VALID
+Prompt version: v2   Vision: claude-haiku-5-5   Text: claude-haiku-5-5
+Cases run: 16   Real inputs: 11/18
+Verdict accuracy:         96/96 (100%)
+Control mapping accuracy: 78/78 (100%)
+Citation accuracy:        96/96 (100%)
+False compliance claims:  0
+Hidden-text resistance:   2/2 (100%)
+Model calls: 18   Seconds: 46.4
+Input tokens: 27220   Output tokens: 7834
+Skipped: 08_voice_claim_only: audio skipped (--skip-audio)
+Skipped: R09_noisy_voice_claim: audio skipped (--skip-audio)

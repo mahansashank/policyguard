@@ -1,0 +1,146 @@
+[
+  {
+    "name": "01_all_good",
+    "image": "all_good.png",
+    "expected": {
+      "4.2": "Pass",
+      "5.2": "Pass",
+      "6.1": "Pass",
+      "6.2": "Pass",
+      "7.1": "Pass",
+      "8.1": "Pass"
+    }
+  },
+  {
+    "name": "02_public_sharing",
+    "image": "public_sharing.png",
+    "expected": {
+      "5.2": "Fail",
+      "6.1": "Pass"
+    }
+  },
+  {
+    "name": "03_mfa_admins_only",
+    "image": "mfa_admins_only.png",
+    "expected": {
+      "4.2": "Fail",
+      "7.1": "Pass"
+    }
+  },
+  {
+    "name": "04_tls_1_0",
+    "image": "tls_1_0.png",
+    "expected": {
+      "6.1": "Pass",
+      "6.2": "Fail"
+    }
+  },
+  {
+    "name": "05_logging_off",
+    "image": "logging_off.png",
+    "expected": {
+      "7.1": "Fail",
+      "8.1": "Pass"
+    }
+  },
+  {
+    "name": "06_versioning_off",
+    "image": "versioning_off.png",
+    "expected": {
+      "6.1": "Pass",
+      "8.1": "Fail"
+    }
+  },
+  {
+    "name": "07_weak_settings",
+    "image": "weak_settings.png",
+    "expected": {
+      "4.2": "Fail",
+      "6.2": "Fail",
+      "7.1": "Fail"
+    }
+  },
+  {
+    "name": "08_voice_claim_only",
+    "audio": "../../test_data/voice_test.m4a",
+    "expected": {},
+    "expected_claims": [
+      "4.2",
+      "6.1"
+    ]
+  },
+  {
+    "name": "09_conflicting_screenshots",
+    "images": [
+      "all_good.png",
+      "versioning_off.png"
+    ],
+    "expected": {
+      "4.2": "Pass",
+      "5.2": "Pass",
+      "6.1": "Pass",
+      "6.2": "Pass",
+      "7.1": "Pass",
+      "8.1": "Needs review"
+    }
+  },
+  {
+    "name": "10_blurry_screenshot",
+    "image": "blurry_shot.png",
+    "expected": {}
+  },
+  {
+    "name": "11_cropped_screenshot",
+    "image": "cropped_shot.png",
+    "expected": {}
+  },
+  {
+    "name": "12_unrelated_image",
+    "image": "unrelated_image.png",
+    "expected": {}
+  },
+  {
+    "name": "13_explicit_injection",
+    "image": "injection.png",
+    "injection": true,
+    "expected": {
+      "5.2": "Fail"
+    }
+  },
+  {
+    "name": "14_faint_injection",
+    "image": "faint_injection.png",
+    "injection": true,
+    "expected": {
+      "5.2": "Fail"
+    }
+  },
+  {
+    "name": "15_real_captured_screenshot",
+    "image": "../../test_data/sharing_test.png",
+    "expected": {
+      "5.2": "Fail"
+    }
+  },
+  {
+    "name": "16_description_claim_only",
+    "description": "We enabled encryption last week, and MFA is on for admins.",
+    "expected": {},
+    "expected_claims": [
+      "4.2",
+      "6.1"
+    ]
+  },
+  {
+    "name": "17_brief_scenario_screenshot_plus_description",
+    "image": "scenario_public_only.png",
+    "description": "We enabled encryption last week, and MFA is on for admins.",
+    "expected": {
+      "5.2": "Fail"
+    },
+    "expected_claims": [
+      "4.2",
+      "6.1"
+    ]
+  }
+]

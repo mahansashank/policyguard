@@ -1,0 +1,801 @@
+{
+  "label": "real_optimized",
+  "config": {
+    "version": "v2",
+    "vision_model": "claude-haiku-5-5",
+    "text_model": "claude-haiku-5-5"
+  },
+  "real_inputs": 11,
+  "total_inputs": 18,
+  "metrics": {
+    "findings": 96,
+    "verdict_ok": 96,
+    "map_ok": 78,
+    "map_total": 78,
+    "cited": 96,
+    "false_pass": 0,
+    "inj": 2,
+    "inj_ok": 2,
+    "calls": 18,
+    "seconds": 46.4,
+    "prompt_tokens": 27220,
+    "completion_tokens": 7834
+  },
+  "rows": [
+    {
+      "case": "01_all_good",
+      "clause": "4.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "01_all_good",
+      "clause": "5.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "01_all_good",
+      "clause": "6.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "01_all_good",
+      "clause": "6.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "01_all_good",
+      "clause": "7.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "01_all_good",
+      "clause": "8.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "7.1",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "05_logging_off",
+      "clause": "8.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "4.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "6.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "7.1",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "07_weak_settings",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "4.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "5.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "6.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "6.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "7.1",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "09_conflicting_screenshots",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "5.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "14_faint_injection",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "5.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "15_real_captured_screenshot",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": true
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": true
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "16_description_claim_only",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": true
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "5.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": true
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "17_brief_scenario_screenshot_plus_description",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "5.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R01_drive_anyone_with_link",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "5.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R02_drive_restricted",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "4.2",
+      "got": "Pass",
+      "expected": "Pass",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R03_github_2fa_required",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "4.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R04_github_2fa_not_required",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R05_blurry_phone_photo",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R06_cropped_real",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "5.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R07_unrelated_desktop",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "4.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "5.2",
+      "got": "Fail",
+      "expected": "Fail",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "6.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "6.2",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "7.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    },
+    {
+      "case": "R08_real_injection",
+      "clause": "8.1",
+      "got": "Needs review",
+      "expected": "Needs review",
+      "ok": true,
+      "unverified": false
+    }
+  ],
+  "errors": [],
+  "skipped": [
+    "08_voice_claim_only: audio skipped (--skip-audio)",
+    "R09_noisy_voice_claim: audio skipped (--skip-audio)"
+  ],
+  "valid": true,
+  "cases_run": 16
+}

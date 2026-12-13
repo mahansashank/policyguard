@@ -5,7 +5,7 @@ PolicyGuard evaluates configuration screenshots, an optional voice explanation a
 
 > **Author:** P. Mahan Sashank Yadav (UID `24BCY70103`, Section `24AIT_SAP_2 (A)`)  
 > **Links (fill in after you publish; see DEPLOY.md):**  
-> - **Live App:** `<add-deployed-streamlit-url>`  
+> - **Live App:** `https://policyguard-m.streamlit.app/`  
 > - **Demo Video:** `<add-video-url>`  
 > - **LinkedIn Post:** `<add-linkedin-post-url>`  
 > - **Public repo:** `https://github.com/mahansashank/policyguard`

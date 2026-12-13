@@ -8,7 +8,7 @@ PolicyGuard evaluates configuration screenshots, an optional voice explanation a
 > - **Live App:** `<add-deployed-streamlit-url>`  
 > - **Demo Video:** `<add-video-url>`  
 > - **LinkedIn Post:** `<add-linkedin-post-url>`  
-> - **Public repo:** `<add-github-url>`
+> - **Public repo:** `https://github.com/mahansashank/policyguard`
 
 ---
 

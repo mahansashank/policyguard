@@ -1,12 +1,12 @@
 PolicyGuard evidence log
 Authors: P. Mahan Sashank Yadav (UID 24BCY70103) & JAMI Y V V S D A VALLABHA
-Generated: 2026-12-14T05:50:06+00:00 by eval/make_proofs.py
+Generated: 2026-12-14T06:43:45+00:00 by eval/make_proofs.py
 Every figure below was produced by a command or read from a saved results file. Nothing is typed by hand.
 
 1. Offline tests
 ----------------
 Command: python -m pytest -q
-Result:  128 passed in 0.38s  (exit code 0)
+Result:  128 passed in 0.49s  (exit code 0)
 
 2. Live evaluation runs (evidence/runs/)
 ---------------------------------------------

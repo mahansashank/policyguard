@@ -8,7 +8,7 @@ Built with Python and Streamlit on the Nexus AI platform (vision, speech and tex
 
 What I learned: put the rules in code, treat all evidence as untrusted data, and measure instead of guessing (baseline prompts vs optimized prompts, across models).
 
-Demo: <video link>   App: https://policyguard-m.streamlit.app/   Code: https://github.com/mahansashank/policyguard
+Demo: https://github.com/mahansashank/policyguard/blob/main/PolicyGuard_demo.mp4   App: https://policyguard-m.streamlit.app/   Code: https://github.com/mahansashank/policyguard
 
 Thank you @Navigate Labs and @Chandigarh University, and the Apex Institute of Technology (AIT) CSE department.
 

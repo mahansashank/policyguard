@@ -1,6 +1,6 @@
 # DESIGN.md: PolicyGuard
 
-**Team:** P. Mahan Sashank Yadav (UID 24BCY70103, Section 24AIT_SAP_2 (A)), 
+**Team:** P. Mahan Sashank Yadav (UID 24BCY70103, Section 24AIT_SAP_2 (A)), JAMI Y V V S D A VALLABHA
 **Status:** Design document. Items marked *(to verify)* depend on Nexus API behaviour that is checked by running `tools/smoke.py` and `eval/run_eval.py`; see evidence/ for results.
 
 ## 1. Problem, users and solution

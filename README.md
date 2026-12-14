@@ -3,7 +3,7 @@
 **AI-assisted security policy compliance reviewer.**  
 PolicyGuard evaluates configuration screenshots, an optional voice explanation and an optional typed description against a numbered security policy. **Models only extract structured observations; deterministic code decides Pass, Fail, or Needs review; and a named human reviewer owns the final decision.**
 
-> **Author:** P. Mahan Sashank Yadav (UID `24BCY70103`, Section `24AIT_SAP_2 (A)`)  
+> **Authors:** P. Mahan Sashank Yadav (UID `24BCY70103`, Section `24AIT_SAP_2 (A)`) & JAMI Y V V S D A VALLABHA  
 > **Links (fill in after you publish; see DEPLOY.md):**  
 > - **Live App:** `https://policyguard-m.streamlit.app/`  
 > - **Demo Video:** `<add-video-url>`  

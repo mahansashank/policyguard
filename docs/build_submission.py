@@ -20,7 +20,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer
 
 ROOT = Path(__file__).resolve().parent.parent
 EV = ROOT / "evidence"
-AUTHOR = "P. Mahan Sashank Yadav | UID 24BCY70103 | 24AIT_SAP_2 (A) | CSE Cybersecurity, Chandigarh University"
+AUTHOR = "P. Mahan Sashank Yadav (UID 24BCY70103) & JAMI Y V V S D A VALLABHA | 24AIT_SAP_2 (A) | CSE Cybersecurity, Chandigarh University"
 
 
 def readme_link(label):
@@ -130,7 +130,7 @@ def build_writeup():
     for t, body in parts:
         flow += [Paragraph(t, hd), Paragraph(body, b)]
     doc = SimpleDocTemplate(str(ROOT / "project-writeup.pdf"), pagesize=A4, leftMargin=16 * mm, rightMargin=16 * mm,
-                            topMargin=14 * mm, bottomMargin=12 * mm, title="PolicyGuard project write-up", author="P. Mahan Sashank Yadav")
+                            topMargin=14 * mm, bottomMargin=12 * mm, title="PolicyGuard project write-up", author="P. Mahan Sashank Yadav, JAMI Y V V S D A VALLABHA")
     doc.build(flow)
 
 

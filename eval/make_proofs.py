@@ -23,7 +23,7 @@ def pytest_line():
 
 
 def main():
-    out = ["PolicyGuard evidence log", "Author: P. Mahan Sashank Yadav (UID 24BCY70103)",
+    out = ["PolicyGuard evidence log", "Authors: P. Mahan Sashank Yadav (UID 24BCY70103) & JAMI Y V V S D A VALLABHA",
            f"Generated: {datetime.now(timezone.utc).isoformat(timespec='seconds')} by eval/make_proofs.py",
            "Every figure below was produced by a command or read from a saved results file. Nothing is typed by hand.", ""]
     line, rc = pytest_line()

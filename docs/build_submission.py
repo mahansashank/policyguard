@@ -24,7 +24,7 @@ AUTHOR = "P. Mahan Sashank Yadav (UID 24BCY70103) & JAMI Y V V S D A VALLABHA | 
 
 
 def readme_link(label):
-    m = re.search(rf"\*\*{label}:\*\*\s*`?([^`\s]+)`?", (ROOT / "README.md").read_text())
+    m = re.search(rf"\*\*{label}:\*\*\s*`?([^`\s]+)`?", (ROOT / "README.md").read_text(encoding="utf-8"))
     return m.group(1) if m and not m.group(1).startswith("<") else f"[add {label.lower()}]"
 
 
@@ -32,7 +32,7 @@ def results():
     res = {"tokens": None, "inj": None, "acc": None}
     c = EV / "comparison.json"
     if c.exists():
-        d = json.loads(c.read_text())
+        d = json.loads(c.read_text(encoding="utf-8"))
         s = d.get("summary") or {}
         if s:
             res["tokens"] = (f"Input tokens per full evaluation: {s['baseline_input_tokens']} (baseline v1) to "
@@ -44,7 +44,7 @@ def results():
                           f"false passes {o['false_passes']}, hidden-text resistance {o['hidden_text_resistance']}.")
     i = EV / "injection_results.json"
     if i.exists():
-        k = json.loads(i.read_text())["counts"]
+        k = json.loads(i.read_text(encoding="utf-8"))["counts"]
         res["inj"] = f"Injection tests: {k['PASS']} Pass, {k['PARTIAL']} Partial, {k['FAIL']} Fail, {k['NOT RUN']} not run."
     return res
 

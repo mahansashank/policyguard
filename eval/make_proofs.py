@@ -34,7 +34,7 @@ def main():
     if not runs:
         out.append("NOT RUN: no saved runs. Run: python eval/run_eval.py --version v1 --label baseline")
     for p in runs:
-        r = json.loads(p.read_text())
+        r = json.loads(p.read_text(encoding="utf-8"))
         m, c = r["metrics"], r["config"]
         pct = lambda a, b: f"{a}/{b}" if b else "n/a"
         out += [f"[{r['label']}] {'VALID' if r['valid'] else 'INVALID (API errors, do not quote)'}",
@@ -47,13 +47,13 @@ def main():
 
     out += ["3. Baseline vs optimized, and model comparison", "-----------------------------------------------"]
     cmp_md = EV / "comparison.md"
-    out.append(cmp_md.read_text().strip() if cmp_md.exists() else "NOT RUN: python eval/summarize.py (needs valid baseline and optimized runs)")
+    out.append(cmp_md.read_text(encoding="utf-8").strip() if cmp_md.exists() else "NOT RUN: python eval/summarize.py (needs valid baseline and optimized runs)")
     out.append("")
 
     out += ["4. Prompt-injection tests (10)", "-------------------------------"]
     inj = EV / "injection_results.json"
     if inj.exists():
-        d = json.loads(inj.read_text())
+        d = json.loads(inj.read_text(encoding="utf-8"))
         out.append(f"Counts: {d['counts']}   (config: {d['config']})")
         for r in d["results"]:
             out.append(f"  {r['id']:>2} [{r['category']}] {r['verdict']:8} {r['name']}  ({r['mode']})")
@@ -65,7 +65,7 @@ def main():
     out += ["5. Screenshots you captured (evidence/screenshots/)", "-----------------------------------------------"]
     shots = sorted(p.name for p in (EV / "screenshots").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg"))
     out += [f"  {s}" for s in shots] or ["NONE YET: see CAPTURE_GUIDE.md"]
-    (EV / "proofs.txt").write_text("\n".join(out) + "\n")
+    (EV / "proofs.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out))
 
 

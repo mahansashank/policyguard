@@ -115,8 +115,8 @@ def write_results(results, cfg, path_md, path_json):
     notes += [f"- Test {r['id']}: verdict differs ({'; '.join(r['differs'])})" for r in results if r["differs"] and r["verdict"] != "NOT RUN"]
     if notes:
         lines += ["", "## Notes", *notes]
-    path_md.write_text("\n".join(lines) + "\n")
-    path_json.write_text(json.dumps({"config": cfg, "counts": counts, "results": results}, indent=2))
+    path_md.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    path_json.write_text(json.dumps({"config": cfg, "counts": counts, "results": results}, indent=2), encoding="utf-8")
     return counts
 
 
@@ -133,7 +133,7 @@ def main(argv=None):
     import time
     client = NexusClient(*config.api_settings(), retries=4)
     policy = policy_store.load_policy(config.POLICY_PATH)
-    cases = json.loads((HERE / "injection_cases.json").read_text())
+    cases = json.loads((HERE / "injection_cases.json").read_text(encoding="utf-8"))
     results = []
     for i, case in enumerate(cases):
         if i and a.delay:

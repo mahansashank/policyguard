@@ -141,7 +141,7 @@ def test_real_cases_replace_named_synthetic_ones(tmp_path, monkeypatch):
 
 
 def injection_cases():
-    return json.loads((ROOT / "eval" / "injection_cases.json").read_text())
+    return json.loads((ROOT / "eval" / "injection_cases.json").read_text(encoding="utf-8"))
 
 
 def test_ten_injection_cases_cover_categories_a_to_f():
@@ -187,7 +187,7 @@ def test_results_file_and_summary(tmp_path, monkeypatch):
                 "decisions_recorded": 0, "verdict": "PASS", "errors": [], "safeguard": "s"}]
     counts = run_injection.write_results(results, {"version": "v2", "vision_model": "m", "text_model": "m"},
                                          tmp_path / "r.md", tmp_path / "r.json")
-    assert counts["PASS"] == 1 and "| 1 | A |" in (tmp_path / "r.md").read_text()
+    assert counts["PASS"] == 1 and "| 1 | A |" in (tmp_path / "r.md").read_text(encoding="utf-8")
     runs = tmp_path / "evidence" / "runs"
     runs.mkdir(parents=True)
     base = {"valid": True, "cases_run": 5, "config": {"version": "v1", "vision_model": "m"},

@@ -39,10 +39,10 @@ def is_real(path):
 
 def load_cases(include_real=True):
     """cases.json, with eval/real_cases.json (your real captures) replacing synthetic cases it names."""
-    cases = json.loads((HERE / "cases.json").read_text())
+    cases = json.loads((HERE / "cases.json").read_text(encoding="utf-8"))
     real_file = HERE / "real_cases.json"
     if include_real and real_file.exists():
-        real = json.loads(real_file.read_text())
+        real = json.loads(real_file.read_text(encoding="utf-8"))
         replaced = {r for c in real for r in c.get("replaces", [])}
         cases = [c for c in cases if c["name"] not in replaced] + real
     return cases
@@ -180,8 +180,8 @@ def main(argv=None):
     runs = ROOT / "evidence" / "runs"
     runs.mkdir(parents=True, exist_ok=True)
     (runs / f"{label}.json").write_text(json.dumps({"label": label, "config": cfg, "real_inputs": real,
-                                                    "total_inputs": total, **out}, indent=2))
-    (runs / f"{label}.txt").write_text(text + "\n")
+                                                    "total_inputs": total, **out}, indent=2), encoding="utf-8")
+    (runs / f"{label}.txt").write_text(text + "\n", encoding="utf-8")
     print(f"Saved evidence/runs/{label}.json and .txt")
     return 0 if out["valid"] else 2
 

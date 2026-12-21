@@ -14,7 +14,7 @@ RUNS = ROOT / "evidence" / "runs"
 
 
 def load_runs():
-    runs = [json.loads(p.read_text()) for p in sorted(RUNS.glob("*.json"))] if RUNS.exists() else []
+    runs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(RUNS.glob("*.json"))] if RUNS.exists() else []
     return [r for r in runs if r.get("valid")], [r["label"] for r in runs if not r.get("valid")]
 
 
@@ -66,8 +66,8 @@ def main():
     if len({r["vision_model"] for r in models}) >= 2:
         lines += ["## Model comparison (same prompt version)", "", *table(models), ""]
     (ROOT / "evidence").mkdir(exist_ok=True)
-    (ROOT / "evidence" / "comparison.md").write_text("\n".join(lines) + "\n")
-    (ROOT / "evidence" / "comparison.json").write_text(json.dumps({"runs": rows, "summary": extra}, indent=2))
+    (ROOT / "evidence" / "comparison.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "evidence" / "comparison.json").write_text(json.dumps({"runs": rows, "summary": extra}, indent=2), encoding="utf-8")
     print("\n".join(lines))
     return 0
 
